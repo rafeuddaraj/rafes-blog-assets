@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="The checker pool: one shared read-only AST and symbol table, four checkers that each build their own types and caches, and diagnostics sorted at the end so output is identical every run">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 14px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:14px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 15px Arial,Helvetica,sans-serif}
+.k{fill:#0F0F0F;font:bold 16px Arial,Helvetica,sans-serif}
+.kt{fill:#0F0F0F;font:14px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.a{stroke:#888888;stroke-width:2;fill:none}
+.ah{fill:#888888}
+</style>
+<rect width="900" height="500" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Four checkers, one program</text>
+<rect x="150" y="58" width="600" height="70" rx="10" class="hot"/>
+<text x="450" y="88" text-anchor="middle" class="k">Shared and read-only: AST, binder symbols, file locals</text>
+<text x="450" y="112" text-anchor="middle" class="kt">parsed and bound once, in parallel, one goroutine per file</text>
+<g>
+<rect x="30" y="182" width="190" height="120" rx="10" class="box"/>
+<text x="125" y="210" text-anchor="middle" class="b">Checker 1</text>
+<text x="125" y="236" text-anchor="middle" class="t">own types</text><text x="125" y="256" text-anchor="middle" class="t">own caches</text><text x="125" y="276" text-anchor="middle" class="t">own global merge</text>
+</g>
+<g>
+<rect x="245" y="182" width="190" height="120" rx="10" class="box"/>
+<text x="340" y="210" text-anchor="middle" class="b">Checker 2</text>
+<text x="340" y="236" text-anchor="middle" class="t">own types</text><text x="340" y="256" text-anchor="middle" class="t">own caches</text><text x="340" y="276" text-anchor="middle" class="t">own global merge</text>
+</g>
+<g>
+<rect x="465" y="182" width="190" height="120" rx="10" class="box"/>
+<text x="560" y="210" text-anchor="middle" class="b">Checker 3</text>
+<text x="560" y="236" text-anchor="middle" class="t">own types</text><text x="560" y="256" text-anchor="middle" class="t">own caches</text><text x="560" y="276" text-anchor="middle" class="t">own global merge</text>
+</g>
+<g>
+<rect x="680" y="182" width="190" height="120" rx="10" class="box"/>
+<text x="775" y="210" text-anchor="middle" class="b">Checker 4</text>
+<text x="775" y="236" text-anchor="middle" class="t">own types</text><text x="775" y="256" text-anchor="middle" class="t">own caches</text><text x="775" y="276" text-anchor="middle" class="t">own global merge</text>
+</g>
+<path d="M125 128 V178" class="a"/><path d="M125 178 l-5 -9 h10z" class="ah"/>
+<path d="M340 128 V178" class="a"/><path d="M340 178 l-5 -9 h10z" class="ah"/>
+<path d="M560 128 V178" class="a"/><path d="M560 178 l-5 -9 h10z" class="ah"/>
+<path d="M775 128 V178" class="a"/><path d="M775 178 l-5 -9 h10z" class="ah"/>
+
+<path d="M125 302 V340 H775 V302" class="a"/>
+<path d="M450 340 V366" class="a"/><path d="M450 366 l-5 -9 h10z" class="ah"/>
+<rect x="250" y="370" width="400" height="50" rx="10" class="box"/>
+<text x="450" y="400" text-anchor="middle" class="b">Diagnostics sorted and deduplicated</text>
+<text x="30" y="456" class="y">7.0: file i goes to checker i % 4</text>
+<text x="450" y="456" class="y">Aug 2026: files that import each other share a checker</text>
+<text x="450" y="488" text-anchor="middle" class="g">Source: typescript-go internal/compiler/checkerpool.go, before and after PR #4313</text>
+</svg>

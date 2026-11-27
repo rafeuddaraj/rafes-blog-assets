@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="In Go a parent and child simply point at each other and the garbage collector cleans up; in Rust tools like oxc store nodes in an arena and keep parent links as indices in a separate column">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 16px Arial,Helvetica,sans-serif}
+.yy{fill:#FFC83B;font:bold 14px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:14px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 15px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.m{fill:#FFFFFF;font:14px "Courier New",monospace}
+.my{fill:#FFC83B;font:bold 14px "Courier New",monospace}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.cell{fill:#1A1A1A;stroke:#888888;stroke-width:1.5}
+.a{stroke:#FFFFFF;stroke-width:2;fill:none}
+.ah{fill:#FFFFFF}
+.p{stroke:#FFC83B;stroke-width:2;fill:none;stroke-dasharray:7 5}
+.ph{fill:#FFC83B}
+.div{stroke:#333333;stroke-width:2}
+</style>
+<rect width="900" height="400" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">The same parent link, two memory models</text>
+<line x1="430" y1="60" x2="430" y2="380" class="div"/>
+<text x="215" y="76" text-anchor="middle" class="y">Go (what typescript-go does)</text>
+<rect x="115" y="100" width="200" height="54" rx="8" class="box"/><text x="215" y="132" text-anchor="middle" class="b">FunctionDeclaration</text>
+<rect x="115" y="236" width="200" height="54" rx="8" class="box"/><text x="215" y="268" text-anchor="middle" class="b">Parameter</text>
+<path d="M180 154 V232" class="a"/><path d="M180 232 l-5 -9 h10z" class="ah"/>
+<path d="M250 236 V158" class="p"/><path d="M250 158 l-5 9 h10z" class="ph"/>
+<text x="168" y="200" text-anchor="end" class="t">child</text>
+<text x="262" y="200" class="yy">Parent *Node</text>
+<text x="215" y="330" text-anchor="middle" class="t">Two plain pointers. A cycle is fine:</text>
+<text x="215" y="350" text-anchor="middle" class="t">the garbage collector frees it later.</text>
+<text x="665" y="76" text-anchor="middle" class="y">Rust (one common pattern)</text>
+<text x="470" y="112" class="g">nodes: arena (Vec)</text>
+<rect x="470" y="122" width="120" height="44" class="cell"/><text x="530" y="150" text-anchor="middle" class="m">0 Program</text>
+<rect x="590" y="122" width="130" height="44" class="cell"/><text x="655" y="150" text-anchor="middle" class="m">1 Function</text>
+<rect x="720" y="122" width="140" height="44" class="cell"/><text x="790" y="150" text-anchor="middle" class="m">2 Parameter</text>
+<text x="470" y="206" class="g">parent_ids: separate column</text>
+<rect x="470" y="216" width="120" height="44" class="cell"/><text x="530" y="244" text-anchor="middle" class="m">-</text>
+<rect x="590" y="216" width="130" height="44" class="cell"/><text x="655" y="244" text-anchor="middle" class="my">0</text>
+<rect x="720" y="216" width="140" height="44" class="cell"/><text x="790" y="244" text-anchor="middle" class="my">1</text>
+<text x="665" y="306" text-anchor="middle" class="t">Links become numbers, not references.</text>
+<text x="665" y="326" text-anchor="middle" class="t">Safe and fast, but every structure</text>
+<text x="665" y="346" text-anchor="middle" class="t">in the compiler must be redesigned.</text>
+<text x="665" y="374" text-anchor="middle" class="g">Pattern used by oxc (parent_ids) and rust-analyzer (la-arena)</text>
+</svg>

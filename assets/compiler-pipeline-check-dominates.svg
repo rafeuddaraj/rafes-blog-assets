@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" role="img" aria-label="The TypeScript compiler pipeline from scanner to emitter, with Sentry measurements showing the checker takes most of the build time">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 15px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:15px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 16px Arial,Helvetica,sans-serif}
+.k{fill:#0F0F0F;font:bold 16px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.a{stroke:#888888;stroke-width:2;fill:none}
+.ah{fill:#888888}
+.old{fill:#FFFFFF}
+.new{fill:#FFC83B}
+</style>
+<rect width="900" height="490" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Five stages, one bottleneck</text>
+<rect x="30" y="64" width="140" height="56" rx="8" class="box"/><text x="100" y="98" text-anchor="middle" class="b">Scanner</text>
+<rect x="205" y="64" width="140" height="56" rx="8" class="box"/><text x="275" y="98" text-anchor="middle" class="b">Parser</text>
+<rect x="380" y="64" width="140" height="56" rx="8" class="box"/><text x="450" y="98" text-anchor="middle" class="b">Binder</text>
+<rect x="555" y="64" width="140" height="56" rx="8" class="hot"/><text x="625" y="98" text-anchor="middle" class="k">Checker</text>
+<rect x="730" y="64" width="140" height="56" rx="8" class="box"/><text x="800" y="98" text-anchor="middle" class="b">Emitter</text>
+<path d="M170 92 H200" class="a"/><path d="M200 92 l-8 -5 v10z" class="ah"/>
+<path d="M345 92 H375" class="a"/><path d="M375 92 l-8 -5 v10z" class="ah"/>
+<path d="M520 92 H550" class="a"/><path d="M550 92 l-8 -5 v10z" class="ah"/>
+<path d="M695 92 H725" class="a"/><path d="M725 92 l-8 -5 v10z" class="ah"/>
+<text x="100" y="146" text-anchor="middle" class="g">text into tokens</text>
+<text x="275" y="146" text-anchor="middle" class="g">tokens into a tree</text>
+<text x="450" y="146" text-anchor="middle" class="g">names into symbols</text>
+<text x="625" y="146" text-anchor="middle" class="g">types and errors</text>
+<text x="800" y="146" text-anchor="middle" class="g">JavaScript and .d.ts</text>
+<text x="100" y="166" text-anchor="middle" class="g">one file at a time</text>
+<text x="275" y="166" text-anchor="middle" class="g">one file at a time</text>
+<text x="450" y="166" text-anchor="middle" class="g">one file at a time</text>
+<text x="625" y="166" text-anchor="middle" class="y">needs other files</text>
+<text x="800" y="166" text-anchor="middle" class="g">one file at a time</text>
+<text x="30" y="224" class="y">Sentry codebase, tsc --noEmit --extendedDiagnostics (May 2025)</text>
+<rect x="30" y="242" width="14" height="14" class="old"/><text x="52" y="254" class="t">TypeScript 5.8 (JavaScript)</text>
+<rect x="290" y="242" width="14" height="14" class="new"/><text x="312" y="254" class="t">Native preview (Go)</text>
+<text x="30" y="300" class="b">Parse</text>
+<rect x="110" y="284" width="37" height="18" class="old"/><text x="156" y="298" class="t">3.48s</text>
+<rect x="110" y="306" width="7" height="18" class="new"/><text x="126" y="320" class="t">0.71s</text>
+<text x="30" y="360" class="b">Bind</text>
+<rect x="110" y="344" width="19" height="18" class="old"/><text x="138" y="358" class="t">1.77s</text>
+<rect x="110" y="366" width="2" height="18" class="new"/><text x="120" y="380" class="t">0.13s</text>
+<text x="30" y="420" class="b">Check</text>
+<rect x="110" y="404" width="680" height="18" class="old"/><text x="798" y="418" class="t">63.26s</text>
+<rect x="110" y="426" width="63" height="18" class="new"/><text x="182" y="440" class="t">5.88s</text>
+<text x="450" y="478" text-anchor="middle" class="g">Source: "Announcing TypeScript Native Previews", Microsoft DevBlogs, May 2025</text>
+</svg>

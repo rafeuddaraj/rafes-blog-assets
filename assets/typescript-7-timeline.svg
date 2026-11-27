@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="Timeline of the TypeScript Go port from the March 2025 announcement to the TypeScript 7.1 beta in October 2026">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.d{fill:#FFC83B;font:bold 15px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:15px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.l{stroke:#888888;stroke-width:2}
+.n{fill:#0F0F0F;stroke:#FFFFFF;stroke-width:2}
+.f{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.s{stroke:#444444;stroke-width:1.5;stroke-dasharray:3 4}
+</style>
+<rect width="900" height="360" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">From announcement to TypeScript 7.1: the Go port timeline</text>
+<line x1="60" y1="185" x2="840" y2="185" class="l"/>
+<g>
+<line x1="70" y1="185" x2="70" y2="120" class="s"/><circle cx="70" cy="185" r="10" class="n"/>
+<text x="70" y="80" text-anchor="middle" class="d">Mar 2025</text><text x="70" y="100" text-anchor="middle" class="t">Port</text><text x="70" y="118" text-anchor="middle" class="t">announced</text>
+</g>
+<g>
+<line x1="180" y1="185" x2="180" y2="240" class="s"/><circle cx="180" cy="185" r="10" class="n"/>
+<text x="180" y="262" text-anchor="middle" class="d">May 2025</text><text x="180" y="282" text-anchor="middle" class="t">Native previews</text><text x="180" y="300" text-anchor="middle" class="g">tsgo binary</text>
+</g>
+<g>
+<line x1="290" y1="185" x2="290" y2="120" class="s"/><circle cx="290" cy="185" r="10" class="n"/>
+<text x="290" y="80" text-anchor="middle" class="d">Dec 2025</text><text x="290" y="100" text-anchor="middle" class="t">74 known gaps</text><text x="290" y="118" text-anchor="middle" class="g">left in error tests</text>
+</g>
+<g>
+<line x1="400" y1="185" x2="400" y2="240" class="s"/><circle cx="400" cy="185" r="10" class="n"/>
+<text x="400" y="262" text-anchor="middle" class="d">Mar 2026</text><text x="400" y="282" text-anchor="middle" class="t">TypeScript 6.0</text><text x="400" y="300" text-anchor="middle" class="g">last JS compiler</text>
+</g>
+<g>
+<line x1="510" y1="185" x2="510" y2="120" class="s"/><circle cx="510" cy="185" r="10" class="n"/>
+<text x="510" y="80" text-anchor="middle" class="d">Apr 2026</text><text x="510" y="100" text-anchor="middle" class="t">7.0 beta</text>
+</g>
+<g>
+<line x1="620" y1="185" x2="620" y2="240" class="s"/><circle cx="620" cy="185" r="10" class="n"/>
+<text x="620" y="262" text-anchor="middle" class="d">Jun 2026</text><text x="620" y="282" text-anchor="middle" class="t">7.0 RC</text>
+</g>
+<g>
+<line x1="730" y1="185" x2="730" y2="120" class="s"/><circle cx="730" cy="185" r="14" class="f"/>
+<text x="730" y="80" text-anchor="middle" class="d">8 Jul 2026</text><text x="730" y="100" text-anchor="middle" class="t">TypeScript 7.0</text><text x="730" y="118" text-anchor="middle" class="g">tsc is now Go</text>
+</g>
+<g>
+<line x1="830" y1="185" x2="830" y2="240" class="s"/><circle cx="830" cy="185" r="10" class="n"/>
+<text x="830" y="262" text-anchor="middle" class="d">Oct 2026</text><text x="830" y="282" text-anchor="middle" class="t">7.1 beta</text><text x="830" y="300" text-anchor="middle" class="g">API returns</text>
+</g>
+<text x="450" y="342" text-anchor="middle" class="g">Source: Microsoft TypeScript DevBlogs announcements, 2025 to 2026</text>
+</svg>

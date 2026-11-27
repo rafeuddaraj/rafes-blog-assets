@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="How AST nodes, symbols and types point at each other in both directions, forming cycles">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 14px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:14px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 15px Arial,Helvetica,sans-serif}
+.k{fill:#0F0F0F;font:bold 15px Arial,Helvetica,sans-serif}
+.kc{fill:#0F0F0F;font:13px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.m{fill:#BBBBBB;font:13px "Courier New",monospace}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.a{stroke:#FFFFFF;stroke-width:2;fill:none}
+.ah{fill:#FFFFFF}
+.p{stroke:#FFC83B;stroke-width:2;fill:none;stroke-dasharray:7 5}
+.ph{fill:#FFC83B}
+</style>
+<rect width="900" height="460" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">One line of code, many arrows in both directions</text>
+<text x="450" y="62" text-anchor="middle" class="m">function greet(name: string) { return name }</text>
+<rect x="60" y="90" width="220" height="56" rx="8" class="box"/>
+<text x="170" y="116" text-anchor="middle" class="b">SourceFile</text><text x="170" y="136" text-anchor="middle" class="g">Node</text>
+<rect x="60" y="210" width="220" height="56" rx="8" class="box"/>
+<text x="170" y="236" text-anchor="middle" class="b">FunctionDeclaration</text><text x="170" y="256" text-anchor="middle" class="g">Node</text>
+<rect x="60" y="330" width="220" height="56" rx="8" class="box"/>
+<text x="170" y="356" text-anchor="middle" class="b">Parameter "name"</text><text x="170" y="376" text-anchor="middle" class="g">Node</text>
+<path d="M140 146 V206" class="a"/><path d="M140 206 l-5 -9 h10z" class="ah"/>
+<path d="M140 266 V326" class="a"/><path d="M140 326 l-5 -9 h10z" class="ah"/>
+<text x="128" y="182" text-anchor="end" class="t">child</text>
+<text x="128" y="302" text-anchor="end" class="t">child</text>
+<path d="M205 206 V150" class="p"/><path d="M205 150 l-5 9 h10z" class="ph"/>
+<path d="M205 326 V270" class="p"/><path d="M205 270 l-5 9 h10z" class="ph"/>
+<text x="217" y="182" class="y">Parent</text>
+<text x="217" y="302" class="y">Parent</text>
+<rect x="500" y="160" width="250" height="96" rx="8" class="hot"/>
+<text x="625" y="188" text-anchor="middle" class="k">Symbol "greet"</text>
+<text x="625" y="210" text-anchor="middle" class="kc">Declarations []*Node</text>
+<text x="625" y="228" text-anchor="middle" class="kc">ValueDeclaration *Node</text>
+<text x="625" y="246" text-anchor="middle" class="kc">Parent *Symbol</text>
+<path d="M496 222 H286" class="a"/><path d="M286 222 l9 -5 v10z" class="ah"/>
+<text x="390" y="212" text-anchor="middle" class="t">ValueDeclaration</text>
+<path d="M280 248 H492" class="p"/><path d="M492 248 l-9 -5 v10z" class="ph"/>
+<text x="390" y="270" text-anchor="middle" class="y">binder links name to symbol</text>
+<rect x="500" y="330" width="250" height="76" rx="8" class="box"/>
+<text x="625" y="358" text-anchor="middle" class="b">Type of greet</text>
+<text x="625" y="380" text-anchor="middle" class="m">symbol *ast.Symbol</text>
+<text x="625" y="397" text-anchor="middle" class="m">checker *Checker</text>
+<path d="M625 326 V262" class="a"/><path d="M625 262 l-5 9 h10z" class="ah"/>
+<text x="637" y="300" class="t">symbol</text>
+<text x="450" y="444" text-anchor="middle" class="g">Field names from typescript-go: ast.Node, ast.Symbol, checker.Type</text>
+</svg>

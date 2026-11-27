@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="How the port worked: TypeScript source goes through Jake Bailey's ts-to-go tool, engineers fix the generated Go, and the same test harness compares baselines until the outputs match">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 14px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:14px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 15px Arial,Helvetica,sans-serif}
+.k{fill:#0F0F0F;font:bold 15px Arial,Helvetica,sans-serif}
+.kt{fill:#0F0F0F;font:14px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.n{fill:#FFC83B;font:bold 22px Arial,Helvetica,sans-serif}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.a{stroke:#FFC83B;stroke-width:2.5;fill:none}
+.ah{fill:#FFC83B}
+.r{stroke:#888888;stroke-width:2;fill:none;stroke-dasharray:6 4}
+.rh{fill:#888888}
+</style>
+<rect width="900" height="380" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Port, test, compare, repeat</text>
+<rect x="20" y="70" width="150" height="100" rx="10" class="box"/>
+<text x="95" y="104" text-anchor="middle" class="b">TypeScript</text><text x="95" y="124" text-anchor="middle" class="b">source</text><text x="95" y="150" text-anchor="middle" class="g">checker.ts and co.</text>
+<rect x="200" y="70" width="150" height="100" rx="10" class="box"/>
+<text x="275" y="104" text-anchor="middle" class="b">ts-to-go</text><text x="275" y="128" text-anchor="middle" class="t">reads types,</text><text x="275" y="146" text-anchor="middle" class="t">writes Go</text>
+<rect x="380" y="70" width="150" height="100" rx="10" class="box"/>
+<text x="455" y="104" text-anchor="middle" class="b">Rough Go</text><text x="455" y="128" text-anchor="middle" class="t">valid syntax,</text><text x="455" y="146" text-anchor="middle" class="t">does not compile</text>
+<rect x="560" y="70" width="150" height="100" rx="10" class="box"/>
+<text x="635" y="104" text-anchor="middle" class="b">Engineers</text><text x="635" y="128" text-anchor="middle" class="t">fix code and</text><text x="635" y="146" text-anchor="middle" class="t">data structures</text>
+<rect x="740" y="70" width="140" height="100" rx="10" class="hot"/>
+<text x="810" y="104" text-anchor="middle" class="k">Same test</text><text x="810" y="124" text-anchor="middle" class="k">harness</text><text x="810" y="150" text-anchor="middle" class="kt">diff baselines</text>
+<path d="M170 120 H196" class="a"/><path d="M196 120 l-9 -5 v10z" class="ah"/>
+<path d="M350 120 H376" class="a"/><path d="M376 120 l-9 -5 v10z" class="ah"/>
+<path d="M530 120 H556" class="a"/><path d="M556 120 l-9 -5 v10z" class="ah"/>
+<path d="M710 120 H736" class="a"/><path d="M736 120 l-9 -5 v10z" class="ah"/>
+<path d="M810 170 V210 H635 V174" class="r"/><path d="M635 174 l-5 9 h10z" class="rh"/>
+<text x="722" y="232" text-anchor="middle" class="g">mismatch? fix and rerun</text>
+<text x="160" y="290" text-anchor="middle" class="n">~1.5 months</text>
+<text x="160" y="314" text-anchor="middle" class="t">Anders hand-ports the</text>
+<text x="160" y="332" text-anchor="middle" class="t">scanner and parser first</text>
+<text x="450" y="290" text-anchor="middle" class="n">125,288 tests</text>
+<text x="450" y="314" text-anchor="middle" class="t">in about 17.7 seconds,</text>
+<text x="450" y="332" text-anchor="middle" class="t">up from 98.9k in 15 minutes</text>
+<text x="740" y="290" text-anchor="middle" class="n">74 of ~6,000</text>
+<text x="740" y="314" text-anchor="middle" class="t">erroring tests still differed</text>
+<text x="740" y="332" text-anchor="middle" class="t">in December 2025</text>
+<text x="450" y="366" text-anchor="middle" class="g">Sources: Jake Bailey's GopherCon 2025 slides, Syntax episode 884, "Progress on TypeScript 7", December 2025</text>
+</svg>
