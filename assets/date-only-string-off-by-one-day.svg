@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="JavaScript reads the date-only string 2026-03-08 as midnight UTC, so a user in Dhaka sees 8 March at 06:00 while a user in New York sees 7 March at 19:00, one day earlier">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 15px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:15px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 16px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.m{fill:#FFFFFF;font:15px "Courier New",monospace}
+.k{fill:#0F0F0F;font:bold 15px "Courier New",monospace}
+.kt{fill:#0F0F0F;font:14px Arial,Helvetica,sans-serif}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.bad{fill:#1A1A1A;stroke:#FFC83B;stroke-width:2.5}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.a{stroke:#888888;stroke-width:2;fill:none}
+.ah{fill:#888888}
+</style>
+<rect width="900" height="400" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Same string, different day: the date-only parsing trap</text>
+<rect x="40" y="66" width="220" height="64" rx="10" class="box"/>
+<text x="150" y="94" text-anchor="middle" class="m">"2026-03-08"</text>
+<text x="150" y="116" text-anchor="middle" class="g">from the API or a date picker</text>
+<path d="M260 98 H326" class="a"/><path d="M326 98 l-10 -6 v12z" class="ah"/>
+<rect x="330" y="66" width="250" height="64" rx="10" class="hot"/>
+<text x="455" y="94" text-anchor="middle" class="k">2026-03-08T00:00Z</text>
+<text x="455" y="116" text-anchor="middle" class="kt">date-only strings are read as UTC</text>
+<path d="M455 130 V170 H190 V196 M455 170 H720 V196" class="a"/>
+<path d="M190 196 l-6 -10 h12z" class="ah"/><path d="M720 196 l-6 -10 h12z" class="ah"/>
+<rect x="60" y="200" width="260" height="110" rx="10" class="box"/>
+<text x="190" y="230" text-anchor="middle" class="b">User in Dhaka (+06:00)</text>
+<text x="190" y="262" text-anchor="middle" class="m">Sun 8 Mar, 06:00</text>
+<text x="190" y="290" text-anchor="middle" class="t">getDate() = 8, looks right</text>
+<rect x="590" y="200" width="260" height="110" rx="10" class="bad"/>
+<text x="720" y="230" text-anchor="middle" class="b">User in New York (-05:00)</text>
+<text x="720" y="262" text-anchor="middle" class="m">Sat 7 Mar, 19:00</text>
+<text x="720" y="290" text-anchor="middle" class="y">getDate() = 7, a day early</text>
+<text x="450" y="348" text-anchor="middle" class="t">Developers east of UTC rarely see this bug. Users west of UTC, such as in the Americas, see it every time.</text>
+<text x="450" y="378" text-anchor="middle" class="g">Measured with Node.js 24, TZ=America/New_York and TZ=Asia/Dhaka</text>
+</svg>

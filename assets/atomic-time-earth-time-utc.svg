@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-label="Atomic time ticks perfectly, Earth's rotation wobbles, and UTC follows atomic time but was stepped back with 27 leap seconds between 1972 and 2016; from 20 May 2027 UTC becomes continuous">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 15px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:15px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 16px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.k{fill:#0F0F0F;font:bold 15px Arial,Helvetica,sans-serif}
+.kt{fill:#0F0F0F;font:13px Arial,Helvetica,sans-serif}
+.tai{stroke:#FFFFFF;stroke-width:3;fill:none}
+.ut1{stroke:#888888;stroke-width:3;fill:none;stroke-dasharray:2 5;stroke-linecap:round}
+.utc{stroke:#FFC83B;stroke-width:3;fill:none}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.ax{stroke:#333333;stroke-width:1.5}
+</style>
+<rect width="900" height="430" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Three clocks humanity keeps, and why UTC needed leap seconds</text>
+<line x1="60" y1="80" x2="60" y2="300" class="ax"/>
+<line x1="60" y1="300" x2="860" y2="300" class="ax"/>
+<path d="M60 90 L860 90" class="tai"/>
+<text x="70" y="80" class="b">TAI: atomic time, never adjusted</text>
+<path d="M60 130 C160 150 230 170 330 200 C430 225 540 238 640 250 C720 258 790 262 860 266" class="ut1"/>
+<text x="250" y="236" class="g">UT1: Earth's actual rotation</text>
+<path d="M60 130 H160 V140 H240 V152 H320 V166 H380 V178 H440 V190 H500 V200 H560 V212 H640 V222 H860" class="utc"/>
+<text x="70" y="122" class="y">UTC: atomic ticks, stepped by leap seconds</text>
+<text x="300" y="150" class="g">each step = one leap second</text>
+<line x1="640" y1="70" x2="640" y2="300" stroke="#FFC83B" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="648" y="290" class="y">20 May 2027</text>
+<text x="70" y="324" class="g">1972</text>
+<text x="590" y="324" class="g">2016</text>
+<text x="838" y="324" class="g">later</text>
+<text x="860" y="60" text-anchor="end" class="g">schematic, not to scale</text>
+<rect x="60" y="346" width="240" height="66" rx="10" class="box"/>
+<text x="180" y="372" text-anchor="middle" class="b">27 leap seconds</text>
+<text x="180" y="394" text-anchor="middle" class="g">1972 to 2016, last on 31 Dec 2016</text>
+<rect x="330" y="346" width="240" height="66" rx="10" class="box"/>
+<text x="450" y="372" text-anchor="middle" class="b">TAI is 37 s ahead</text>
+<text x="450" y="394" text-anchor="middle" class="g">10 s at the start plus 27</text>
+<rect x="600" y="346" width="260" height="66" rx="10" class="hot"/>
+<text x="730" y="372" text-anchor="middle" class="k">No more leap seconds</text>
+<text x="730" y="394" text-anchor="middle" class="kt">CGPM 2026: gap may grow to 1 hour</text>
+</svg>

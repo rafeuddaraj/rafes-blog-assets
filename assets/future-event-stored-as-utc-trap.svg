@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" role="img" aria-label="A meeting booked in May 2009 for 10:00 Dhaka time and stored as 04:00 UTC shows up as 11:00 after Bangladesh moved to UTC+7; storing the wall time and the zone name keeps it at 10:00">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 15px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:14px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 16px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.m{fill:#FFFFFF;font:14px "Courier New",monospace}
+.my{fill:#FFC83B;font:bold 14px "Courier New",monospace}
+.k{fill:#0F0F0F;font:bold 14px "Courier New",monospace}
+.kb{fill:#0F0F0F;font:bold 16px Arial,Helvetica,sans-serif}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.bad{fill:#1A1A1A;stroke:#FFC83B;stroke-width:2.5}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.a{stroke:#888888;stroke-width:2;fill:none}
+.ah{fill:#888888}
+.div{stroke:#333333;stroke-width:2}
+</style>
+<rect width="900" height="450" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Why future events must not be stored as UTC alone</text>
+<text x="40" y="74" class="y">Option A: convert to UTC when the user books</text>
+<rect x="40" y="88" width="230" height="84" rx="10" class="box"/>
+<text x="155" y="114" text-anchor="middle" class="b">May 2009: user books</text>
+<text x="155" y="140" text-anchor="middle" class="m">1 Jul, 10:00 Dhaka</text>
+<text x="155" y="160" text-anchor="middle" class="g">rules known today: +06:00</text>
+<path d="M270 130 H326" class="a"/><path d="M326 130 l-10 -6 v12z" class="ah"/>
+<rect x="330" y="88" width="230" height="84" rx="10" class="box"/>
+<text x="445" y="114" text-anchor="middle" class="b">Database stores</text>
+<text x="445" y="146" text-anchor="middle" class="m">2009-07-01T04:00Z</text>
+<path d="M560 130 H616" class="a"/><path d="M616 130 l-10 -6 v12z" class="ah"/>
+<rect x="620" y="88" width="240" height="84" rx="10" class="bad"/>
+<text x="740" y="114" text-anchor="middle" class="b">1 Jul: app shows</text>
+<text x="740" y="140" text-anchor="middle" class="my">11:00 (+07:00)</text>
+<text x="740" y="160" text-anchor="middle" class="g">an hour late</text>
+<text x="590" y="200" text-anchor="middle" class="g">19 June: Bangladesh moves its clocks to +07:00</text>
+<line x1="40" y1="226" x2="860" y2="226" class="div"/>
+<text x="40" y="262" class="y">Option B: keep what the user meant, derive UTC later</text>
+<rect x="40" y="276" width="230" height="84" rx="10" class="box"/>
+<text x="155" y="302" text-anchor="middle" class="b">May 2009: user books</text>
+<text x="155" y="328" text-anchor="middle" class="m">1 Jul, 10:00 Dhaka</text>
+<path d="M270 318 H326" class="a"/><path d="M326 318 l-10 -6 v12z" class="ah"/>
+<rect x="330" y="276" width="230" height="84" rx="10" class="box"/>
+<text x="445" y="302" text-anchor="middle" class="b">Database stores</text>
+<text x="445" y="328" text-anchor="middle" class="m">2009-07-01 10:00</text>
+<text x="445" y="348" text-anchor="middle" class="m">Asia/Dhaka</text>
+<path d="M560 318 H616" class="a"/><path d="M616 318 l-10 -6 v12z" class="ah"/>
+<rect x="620" y="276" width="240" height="84" rx="10" class="hot"/>
+<text x="740" y="302" text-anchor="middle" class="kb">1 Jul: app shows</text>
+<text x="740" y="328" text-anchor="middle" class="k">10:00 (+07:00)</text>
+<text x="740" y="348" text-anchor="middle" class="k">= 03:00Z</text>
+<text x="450" y="400" text-anchor="middle" class="t">The wall time is the fact the user gave you. UTC is a calculation that depends on today's rules.</text>
+<text x="450" y="430" text-anchor="middle" class="g">Values from a Python zoneinfo run against the IANA tz database</text>
+</svg>

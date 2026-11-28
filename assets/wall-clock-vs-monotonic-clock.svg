@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="Example: a request takes 500 milliseconds, but the wall clock is stepped back one second in the middle, so end minus start on the wall clock is minus 500 milliseconds while the monotonic clock correctly measures 500 milliseconds">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 14px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:15px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 16px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.m{fill:#FFFFFF;font:14px "Courier New",monospace}
+.my{fill:#FFC83B;font:bold 16px "Courier New",monospace}
+.wall{stroke:#FFFFFF;stroke-width:3;fill:none}
+.mono{stroke:#FFC83B;stroke-width:3;fill:none}
+.step{stroke:#FFC83B;stroke-width:2;fill:none;stroke-dasharray:5 4}
+.dot{fill:#FFFFFF}
+.doty{fill:#FFC83B}
+.div{stroke:#333333;stroke-width:2}
+</style>
+<rect width="900" height="420" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Measuring how long something took: two clocks, two answers</text>
+<text x="40" y="72" class="b">Wall clock</text>
+<text x="40" y="92" class="g">NTP may step it backward or forward</text>
+<path d="M300 120 H500" class="wall"/>
+<circle cx="300" cy="120" r="6" class="dot"/>
+<text x="300" y="148" text-anchor="middle" class="m">start</text>
+<text x="300" y="166" text-anchor="middle" class="m">12:00:00.000</text>
+<path d="M500 120 V178" class="step"/><path d="M500 182 l-6 -10 h12z" class="doty"/>
+<text x="512" y="154" class="y">NTP steps the clock back 1 s</text>
+<path d="M500 186 H700" class="wall"/>
+<circle cx="700" cy="186" r="6" class="dot"/>
+<text x="700" y="214" text-anchor="middle" class="m">end</text>
+<text x="700" y="232" text-anchor="middle" class="m">11:59:59.500</text>
+<text x="300" y="232" text-anchor="middle" class="t">end - start =</text>
+<text x="300" y="256" text-anchor="middle" class="my">-500 ms</text>
+<line x1="40" y1="276" x2="860" y2="276" class="div"/>
+<text x="40" y="306" class="b">Monotonic clock</text>
+<text x="40" y="326" class="g">only ever moves forward</text>
+<path d="M300 330 H700" class="mono"/>
+<circle cx="300" cy="330" r="6" class="doty"/><text x="300" y="358" text-anchor="middle" class="m">start 1000.000</text>
+<circle cx="700" cy="330" r="6" class="doty"/><text x="700" y="358" text-anchor="middle" class="m">end 1000.500</text>
+<text x="500" y="320" text-anchor="middle" class="my">500 ms</text>
+<text x="450" y="392" text-anchor="middle" class="t">Wall time says when something happened. Monotonic time says how long it took.</text>
+<text x="450" y="412" text-anchor="middle" class="g">Illustrative numbers</text>
+</svg>

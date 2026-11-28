@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="Decision guide for storing time: a moment that already happened is stored as an instant; a future human event is stored as wall time plus an IANA zone with UTC derived; a calendar date with no time is stored as a plain date; a length of time is stored as a duration">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 14px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:14px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 16px Arial,Helvetica,sans-serif}
+.k{fill:#0F0F0F;font:bold 15px Arial,Helvetica,sans-serif}
+.kt{fill:#0F0F0F;font:13px Arial,Helvetica,sans-serif}
+.km{fill:#0F0F0F;font:bold 13px "Courier New",monospace}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.a{stroke:#888888;stroke-width:2;fill:none}
+.ah{fill:#888888}
+</style>
+<rect width="900" height="500" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">What are you storing? Four kinds of time, four answers</text>
+<rect x="300" y="58" width="300" height="56" rx="10" class="box"/>
+<text x="450" y="92" text-anchor="middle" class="b">What does this value mean?</text>
+<path d="M450 114 V140 M120 140 H780 M120 140 V170 M340 140 V170 M560 140 V170 M780 140 V170" class="a"/>
+<path d="M120 170 l-6 -10 h12z M340 170 l-6 -10 h12z M560 170 l-6 -10 h12z M780 170 l-6 -10 h12z" class="ah"/>
+<g>
+<rect x="20" y="174" width="200" height="110" rx="10" class="box"/>
+<text x="120" y="202" text-anchor="middle" class="b">It already</text>
+<text x="120" y="222" text-anchor="middle" class="b">happened</text>
+<text x="120" y="250" text-anchor="middle" class="g">created_at, payments,</text>
+<text x="120" y="268" text-anchor="middle" class="g">logs, last login</text>
+</g>
+<g>
+<rect x="240" y="174" width="200" height="110" rx="10" class="box"/>
+<text x="340" y="202" text-anchor="middle" class="b">A future event</text>
+<text x="340" y="222" text-anchor="middle" class="b">people attend</text>
+<text x="340" y="250" text-anchor="middle" class="g">meetings, flights,</text>
+<text x="340" y="268" text-anchor="middle" class="g">reminders, exams</text>
+</g>
+<g>
+<rect x="460" y="174" width="200" height="110" rx="10" class="box"/>
+<text x="560" y="202" text-anchor="middle" class="b">A date with</text>
+<text x="560" y="222" text-anchor="middle" class="b">no clock time</text>
+<text x="560" y="250" text-anchor="middle" class="g">birthdays, holidays,</text>
+<text x="560" y="268" text-anchor="middle" class="g">due dates</text>
+</g>
+<g>
+<rect x="680" y="174" width="200" height="110" rx="10" class="box"/>
+<text x="780" y="202" text-anchor="middle" class="b">A length</text>
+<text x="780" y="222" text-anchor="middle" class="b">of time</text>
+<text x="780" y="250" text-anchor="middle" class="g">timeouts, request</text>
+<text x="780" y="268" text-anchor="middle" class="g">latency, durations</text>
+</g>
+<path d="M120 284 V314 M340 284 V314 M560 284 V314 M780 284 V314" class="a"/>
+<g>
+<rect x="20" y="318" width="200" height="120" rx="10" class="hot"/>
+<text x="120" y="346" text-anchor="middle" class="k">An instant</text>
+<text x="120" y="372" text-anchor="middle" class="km">timestamptz</text>
+<text x="120" y="392" text-anchor="middle" class="km">Temporal.Instant</text>
+<text x="120" y="420" text-anchor="middle" class="kt">UTC is the right answer</text>
+</g>
+<g>
+<rect x="240" y="318" width="200" height="120" rx="10" class="hot"/>
+<text x="340" y="346" text-anchor="middle" class="k">Wall time + zone</text>
+<text x="340" y="372" text-anchor="middle" class="km">10:00 + Asia/Dhaka</text>
+<text x="340" y="392" text-anchor="middle" class="km">ZonedDateTime</text>
+<text x="340" y="420" text-anchor="middle" class="kt">UTC only as a cache</text>
+</g>
+<g>
+<rect x="460" y="318" width="200" height="120" rx="10" class="hot"/>
+<text x="560" y="346" text-anchor="middle" class="k">A plain date</text>
+<text x="560" y="372" text-anchor="middle" class="km">date column</text>
+<text x="560" y="392" text-anchor="middle" class="km">Temporal.PlainDate</text>
+<text x="560" y="420" text-anchor="middle" class="kt">no time, no zone</text>
+</g>
+<g>
+<rect x="680" y="318" width="200" height="120" rx="10" class="hot"/>
+<text x="780" y="346" text-anchor="middle" class="k">A duration</text>
+<text x="780" y="372" text-anchor="middle" class="km">interval, ms</text>
+<text x="780" y="392" text-anchor="middle" class="km">performance.now()</text>
+<text x="780" y="420" text-anchor="middle" class="kt">measure with a monotonic clock</text>
+</g>
+<text x="450" y="478" text-anchor="middle" class="g">Never store an offset like +06:00 or an abbreviation like BST in place of a zone name</text>
+</svg>

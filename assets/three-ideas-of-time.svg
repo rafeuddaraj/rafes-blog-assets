@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="The three ideas behind every timestamp: an instant, the zone rules, and the wall time; converting an instant to wall time gives one answer, converting wall time to an instant gives zero, one or two">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 15px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:15px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 17px Arial,Helvetica,sans-serif}
+.k{fill:#0F0F0F;font:bold 17px Arial,Helvetica,sans-serif}
+.kt{fill:#0F0F0F;font:14px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.m{fill:#BBBBBB;font:14px "Courier New",monospace}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.a{stroke:#FFFFFF;stroke-width:2.5;fill:none}
+.ah{fill:#FFFFFF}
+.p{stroke:#FFC83B;stroke-width:2.5;fill:none;stroke-dasharray:8 5}
+.ph{fill:#FFC83B}
+</style>
+<rect width="900" height="420" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Every timestamp is three ideas, not one</text>
+<rect x="30" y="70" width="250" height="120" rx="10" class="box"/>
+<text x="155" y="102" text-anchor="middle" class="b">Instant</text>
+<text x="155" y="128" text-anchor="middle" class="t">one point on the</text>
+<text x="155" y="148" text-anchor="middle" class="t">global timeline</text>
+<text x="155" y="174" text-anchor="middle" class="m">2026-11-29T12:00Z</text>
+<rect x="620" y="70" width="250" height="120" rx="10" class="box"/>
+<text x="745" y="102" text-anchor="middle" class="b">Wall time</text>
+<text x="745" y="128" text-anchor="middle" class="t">what a clock on the</text>
+<text x="745" y="148" text-anchor="middle" class="t">wall shows</text>
+<text x="745" y="174" text-anchor="middle" class="m">29 Nov, 18:00</text>
+<rect x="300" y="250" width="300" height="120" rx="10" class="hot"/>
+<text x="450" y="282" text-anchor="middle" class="k">Zone rules</text>
+<text x="450" y="308" text-anchor="middle" class="kt">a political, changeable table</text>
+<text x="450" y="328" text-anchor="middle" class="kt">of offsets over history</text>
+<text x="450" y="354" text-anchor="middle" class="kt">Asia/Dhaka</text>
+<path d="M282 112 H614" class="a"/><path d="M614 112 l-10 -6 v12z" class="ah"/>
+<text x="450" y="100" text-anchor="middle" class="t">instant + rules: always exactly one answer</text>
+<path d="M618 160 H286" class="p"/><path d="M286 160 l10 -6 v12z" class="ph"/>
+<text x="450" y="184" text-anchor="middle" class="y">wall time + rules: zero, one or two answers</text>
+<path d="M450 246 V196" class="a" stroke-dasharray="3 4"/>
+<text x="450" y="404" text-anchor="middle" class="g">Zero answers in a daylight saving gap, two answers in an overlap</text>
+</svg>

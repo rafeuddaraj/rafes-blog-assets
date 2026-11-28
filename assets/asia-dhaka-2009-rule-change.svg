@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="Asia/Dhaka in 2009: UTC+6 until 19 June at 23:00, then UTC+7 until midnight on 31 December, when the hour from 23:00 to midnight happened twice">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 15px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:15px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 17px Arial,Helvetica,sans-serif}
+.k{fill:#0F0F0F;font:bold 17px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.six{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.seven{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.tick{stroke:#888888;stroke-width:1.5}
+.pin{stroke:#FFC83B;stroke-width:2;stroke-dasharray:4 4}
+</style>
+<rect width="900" height="420" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Asia/Dhaka in 2009: the year Bangladesh changed its clocks</text>
+<rect x="40" y="110" width="378" height="70" class="six"/>
+<rect x="418" y="110" width="438" height="70" class="seven"/>
+<text x="229" y="152" text-anchor="middle" class="b">UTC+06:00</text>
+<text x="637" y="152" text-anchor="middle" class="k">UTC+07:00 (daylight saving)</text>
+<line x1="40" y1="196" x2="856" y2="196" class="tick"/>
+<text x="40" y="216" class="g">1 Jan</text>
+<text x="418" y="216" text-anchor="middle" class="g">19 Jun</text>
+<text x="856" y="216" text-anchor="end" class="g">31 Dec</text>
+<line x1="418" y1="80" x2="418" y2="110" class="pin"/>
+<text x="418" y="72" text-anchor="middle" class="y">19 Jun, 23:00 becomes 00:00</text>
+<line x1="856" y1="80" x2="856" y2="110" class="pin"/>
+<text x="856" y="72" text-anchor="end" class="y">31 Dec, midnight becomes 23:00</text>
+<text x="60" y="262" class="b">What it meant for software</text>
+<text x="60" y="292" class="t">8 Jun: tzdb 2009i adds the rule; a fix ships on 15 Jun, four days before clocks move</text>
+<text x="60" y="318" class="t">Sep to Oct: the planned end on 30 Sep is dropped, DST continues "indefinitely"</text>
+<text x="60" y="344" class="t">About 23 Dec: the cabinet ends DST; tzdb 2009u ships on 26 Dec</text>
+<text x="60" y="370" class="t">31 Dec: the hour from 23:00 to midnight happens twice, on New Year's Eve</text>
+<text x="450" y="404" text-anchor="middle" class="g">Sources: tz database asia file and NEWS, tz mailing list June and December 2009</text>
+</svg>
