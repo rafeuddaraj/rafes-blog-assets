@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-label="From bytes to pixels: HTML is parsed into the DOM while a preload scanner fetches CSS, scripts and images early; CSS becomes the CSSOM; style, layout and paint run on the main thread, and the compositor and GPU draw the frame">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:13px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 15px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.k{fill:#0F0F0F;font:bold 15px Arial,Helvetica,sans-serif}
+.kt{fill:#0F0F0F;font:13px Arial,Helvetica,sans-serif}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.side{fill:#141414;stroke:#888888;stroke-width:2;stroke-dasharray:6 4}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.a{stroke:#888888;stroke-width:2;fill:none}
+.ah{fill:#888888}
+</style>
+<rect width="900" height="430" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">From bytes to pixels, inside the renderer</text>
+<rect x="30" y="70" width="150" height="60" rx="8" class="box"/><text x="105" y="98" text-anchor="middle" class="b">HTML bytes</text><text x="105" y="118" text-anchor="middle" class="g">streamed in</text>
+<rect x="230" y="70" width="150" height="60" rx="8" class="box"/><text x="305" y="98" text-anchor="middle" class="b">DOM</text><text x="305" y="118" text-anchor="middle" class="g">parse and build</text>
+<rect x="230" y="170" width="150" height="60" rx="8" class="box"/><text x="305" y="198" text-anchor="middle" class="b">CSSOM</text><text x="305" y="218" text-anchor="middle" class="g">from every stylesheet</text>
+<rect x="30" y="250" width="150" height="70" rx="8" class="side"/><text x="105" y="278" text-anchor="middle" class="b">preload scanner</text><text x="105" y="298" text-anchor="middle" class="g">fetches CSS, JS,</text><text x="105" y="314" text-anchor="middle" class="g">images early</text>
+<rect x="430" y="118" width="130" height="60" rx="8" class="box"/><text x="495" y="146" text-anchor="middle" class="b">Style</text><text x="495" y="166" text-anchor="middle" class="g">which rules apply</text>
+<rect x="590" y="118" width="130" height="60" rx="8" class="box"/><text x="655" y="146" text-anchor="middle" class="b">Layout</text><text x="655" y="166" text-anchor="middle" class="g">sizes, positions</text>
+<rect x="750" y="118" width="120" height="60" rx="8" class="box"/><text x="810" y="146" text-anchor="middle" class="b">Paint</text><text x="810" y="166" text-anchor="middle" class="g">draw commands</text>
+<rect x="590" y="240" width="280" height="70" rx="8" class="hot"/><text x="730" y="270" text-anchor="middle" class="k">Composite and draw</text><text x="730" y="292" text-anchor="middle" class="kt">compositor thread and GPU, off the main thread</text>
+<path d="M180 100 H224" class="a"/><path d="M224 100 l-9 -5 v10z" class="ah"/>
+<path d="M105 130 V244" class="a"/><path d="M105 244 l-5 -9 h10z" class="ah"/>
+<path d="M180 285 C210 285 210 200 224 200" class="a"/><path d="M224 200 l-9 -4 l1 9z" class="ah"/>
+<path d="M380 100 C405 100 405 140 424 144" class="a"/><path d="M424 144 l-9 -5 v10z" class="ah"/>
+<path d="M380 200 C405 200 405 160 424 156" class="a"/><path d="M424 156 l-9 -5 v10z" class="ah"/>
+<path d="M560 148 H584" class="a"/><path d="M584 148 l-9 -5 v10z" class="ah"/>
+<path d="M720 148 H744" class="a"/><path d="M744 148 l-9 -5 v10z" class="ah"/>
+<path d="M810 178 V234" class="a"/><path d="M810 234 l-5 -9 h10z" class="ah"/>
+<text x="40" y="366" class="t">A plain script tag pauses the parser until the script has downloaded and run. CSS does not pause parsing, but nothing is painted until the</text>
+<text x="40" y="386" class="t">stylesheets in the head have arrived. That is why "render-blocking" resources decide when the first pixels appear.</text>
+<text x="450" y="416" text-anchor="middle" class="g">Simplified from Chrome's RenderingNG architecture and MDN's "How browsers work"</text>
+</svg>

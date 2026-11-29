@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Round trips needed before the browser can send its HTTP request: three with TCP and TLS 1.2, two with TCP and TLS 1.3, one with QUIC, and zero with QUIC 0-RTT on a resumed connection">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:14px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 15px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.k{fill:#0F0F0F;font:bold 13px Arial,Helvetica,sans-serif}
+.tcp{fill:#FFFFFF}
+.tls{fill:#FFC83B}
+.q{fill:#4FC3F7}
+.req{fill:#1A1A1A;stroke:#9CCC65;stroke-width:2}
+.ax{stroke:#333333;stroke-width:1.5}
+</style>
+<rect width="900" height="400" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Round trips before the first HTTP request can leave</text>
+<line x1="300" y1="60" x2="300" y2="330" class="ax"/>
+<line x1="440" y1="60" x2="440" y2="330" class="ax"/>
+<line x1="580" y1="60" x2="580" y2="330" class="ax"/>
+<line x1="720" y1="60" x2="720" y2="330" class="ax"/>
+<text x="300" y="352" text-anchor="middle" class="g">0</text><text x="440" y="352" text-anchor="middle" class="g">1 RTT</text><text x="580" y="352" text-anchor="middle" class="g">2 RTT</text><text x="720" y="352" text-anchor="middle" class="g">3 RTT</text>
+<text x="40" y="96" class="b">TCP + TLS 1.2</text>
+<rect x="300" y="78" width="140" height="28" class="tcp"/><text x="370" y="97" text-anchor="middle" class="k">TCP</text>
+<rect x="440" y="78" width="280" height="28" class="tls"/><text x="580" y="97" text-anchor="middle" class="k">TLS 1.2 (two round trips)</text>
+<rect x="720" y="78" width="110" height="28" class="req"/><text x="775" y="97" text-anchor="middle" class="t">request</text>
+<text x="40" y="160" class="b">TCP + TLS 1.3</text>
+<rect x="300" y="142" width="140" height="28" class="tcp"/><text x="370" y="161" text-anchor="middle" class="k">TCP</text>
+<rect x="440" y="142" width="140" height="28" class="tls"/><text x="510" y="161" text-anchor="middle" class="k">TLS 1.3</text>
+<rect x="580" y="142" width="110" height="28" class="req"/><text x="635" y="161" text-anchor="middle" class="t">request</text>
+<text x="40" y="224" class="b">QUIC (HTTP/3)</text>
+<rect x="300" y="206" width="140" height="28" class="q"/><text x="370" y="225" text-anchor="middle" class="k">QUIC + TLS 1.3</text>
+<rect x="440" y="206" width="110" height="28" class="req"/><text x="495" y="225" text-anchor="middle" class="t">request</text>
+<text x="40" y="288" class="b">QUIC 0-RTT</text>
+<text x="40" y="306" class="g">returning visitor</text>
+<rect x="300" y="270" width="110" height="28" class="req"/><text x="355" y="289" text-anchor="middle" class="t">request</text>
+<text x="420" y="289" class="g">sent with the very first packet</text>
+<text x="450" y="384" text-anchor="middle" class="t">Measured from Dhaka: one round trip took about 10 ms to Cloudflare's Dhaka edge and about 249 ms to AWS in Virginia.</text>
+</svg>

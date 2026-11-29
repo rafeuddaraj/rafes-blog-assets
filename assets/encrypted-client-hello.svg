@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="Encrypted Client Hello: without ECH the server name travels in plain text; with ECH, observers only see the public name cloudflare-ech.com while the real name is encrypted inside">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 15px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:14px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 15px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.m{fill:#FFFFFF;font:14px "Courier New",monospace}
+.k{fill:#0F0F0F;font:bold 14px "Courier New",monospace}
+.env{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.inner{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.div{stroke:#333333;stroke-width:2}
+</style>
+<rect width="900" height="380" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">What the network can read in your first TLS message</text>
+<line x1="450" y1="60" x2="450" y2="300" class="div"/>
+<text x="225" y="76" text-anchor="middle" class="y">Without ECH</text>
+<rect x="45" y="96" width="360" height="170" rx="10" class="env"/>
+<text x="65" y="126" class="b">ClientHello</text>
+<text x="65" y="158" class="m">server name:</text>
+<text x="65" y="182" class="m">www.rafeuddaraj.me</text>
+<text x="65" y="222" class="g">readable by your ISP, your office</text>
+<text x="65" y="240" class="g">network, and anyone on the path</text>
+<text x="675" y="76" text-anchor="middle" class="y">With ECH</text>
+<rect x="495" y="96" width="360" height="170" rx="10" class="env"/>
+<text x="515" y="126" class="b">Outer ClientHello</text>
+<text x="515" y="154" class="m">server name: cloudflare-ech.com</text>
+<rect x="515" y="172" width="320" height="76" rx="8" class="inner"/>
+<text x="530" y="198" class="k">encrypted inner ClientHello</text>
+<text x="530" y="222" class="k">server name: www.rafeuddaraj.me</text>
+<text x="450" y="330" text-anchor="middle" class="t">The key that encrypts the inner hello comes from the site's HTTPS DNS record (the 71-byte "ech" value).</text>
+<text x="450" y="354" text-anchor="middle" class="g">Encrypted Client Hello is RFC 9849 (March 2026). The IP address is still visible; ECH hides the name, not the destination.</text>
+</svg>

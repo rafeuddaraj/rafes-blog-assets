@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-label="Resolving www.rafeuddaraj.me from scratch: a root server refers to the .me servers, the .me servers refer to Cloudflare's name servers, whose own address needs a separate lookup, and Cloudflare's server answers with the IP addresses">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 14px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:14px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 15px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.m{fill:#BBBBBB;font:13px "Courier New",monospace}
+.k{fill:#0F0F0F;font:bold 15px Arial,Helvetica,sans-serif}
+.km{fill:#0F0F0F;font:13px "Courier New",monospace}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.side{fill:#141414;stroke:#888888;stroke-width:2;stroke-dasharray:6 4}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.a{stroke:#888888;stroke-width:2;fill:none}
+.ah{fill:#888888}
+</style>
+<rect width="900" height="470" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Resolving www.rafeuddaraj.me with an empty cache</text>
+<rect x="30" y="170" width="200" height="110" rx="10" class="hot"/>
+<text x="130" y="210" text-anchor="middle" class="k">Recursive resolver</text>
+<text x="130" y="234" text-anchor="middle" class="km">"where is</text>
+<text x="130" y="252" text-anchor="middle" class="km">www.rafeuddaraj.me?"</text>
+<rect x="420" y="60" width="440" height="66" rx="10" class="box"/>
+<text x="440" y="88" class="b">1. b.root-servers.net</text><text x="840" y="88" text-anchor="end" class="y">57.8 ms</text>
+<text x="440" y="110" class="t">"I don't know, but .me is run by a0.nic.me and four others"</text>
+<rect x="420" y="146" width="440" height="66" rx="10" class="box"/>
+<text x="440" y="174" class="b">2. a0.nic.me</text><text x="840" y="174" text-anchor="end" class="y">54.7 ms</text>
+<text x="440" y="196" class="t">"rafeuddaraj.me is served by two Cloudflare name servers"</text>
+<rect x="420" y="232" width="440" height="66" rx="10" class="side"/>
+<text x="440" y="260" class="b">side trip: where is jaziel.ns.cloudflare.com?</text><text x="840" y="260" text-anchor="end" class="y">145.0 ms</text>
+<text x="440" y="282" class="g">no glue record, so walk the .com tree for its address first</text>
+<rect x="420" y="318" width="440" height="80" rx="10" class="box"/>
+<text x="440" y="346" class="b">3. jaziel.ns.cloudflare.com</text><text x="840" y="346" text-anchor="end" class="y">53.8 ms</text>
+<text x="440" y="368" class="m">A 172.67.149.160, 104.21.95.236 (TTL 300)</text>
+<text x="440" y="386" class="m">HTTPS alpn h3,h2, ech, ip hints</text>
+<path d="M230 200 C320 160 340 100 414 93" class="a"/><path d="M414 93 l-10 -4 l2 9z" class="ah"/>
+<path d="M230 215 C320 200 340 180 414 179" class="a"/><path d="M414 179 l-10 -5 v10z" class="ah"/>
+<path d="M230 235 C320 245 340 262 414 265" class="a"/><path d="M414 265 l-10 -5 v10z" class="ah"/>
+<path d="M230 255 C320 300 340 350 414 356" class="a"/><path d="M414 356 l-10 -6 l1 9z" class="ah"/>
+<text x="450" y="432" text-anchor="middle" class="t">About 311 ms in total, measured from Dhaka with url-journey. With a warm cache, the same answer took 10.7 ms.</text>
+<text x="450" y="456" text-anchor="middle" class="g">The resolver remembers each answer for its TTL, so most lookups skip every step shown here</text>
+</svg>
