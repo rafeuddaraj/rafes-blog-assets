@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="A lost update: with 10 tickets in stock, two buyers both read 10 and both write 9, so two tickets are sold but the stock only drops by one">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 15px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:15px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 16px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.m{fill:#FFFFFF;font:15px "Courier New",monospace}
+.k{fill:#0F0F0F;font:bold 15px "Courier New",monospace}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.a{stroke:#888888;stroke-width:2;fill:none}
+.ah{fill:#888888}
+</style>
+<rect width="900" height="400" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Why the stock count was wrong too: the lost update</text>
+<rect x="360" y="60" width="180" height="50" rx="8" class="box"/><text x="450" y="91" text-anchor="middle" class="m">stock = 10</text>
+<path d="M400 110 L240 160" class="a"/><path d="M240 160 l4 -10 l6 8z" class="ah"/>
+<path d="M500 110 L660 160" class="a"/><path d="M660 160 l-10 -2 l6 -8z" class="ah"/>
+<rect x="100" y="164" width="280" height="80" rx="8" class="box"/>
+<text x="240" y="194" text-anchor="middle" class="b">Buyer A</text>
+<text x="240" y="222" text-anchor="middle" class="m">read 10, write 10 - 1</text>
+<rect x="520" y="164" width="280" height="80" rx="8" class="box"/>
+<text x="660" y="194" text-anchor="middle" class="b">Buyer B</text>
+<text x="660" y="222" text-anchor="middle" class="m">read 10, write 10 - 1</text>
+<path d="M240 244 L400 290" class="a"/><path d="M400 290 l-10 0 l5 -8z" class="ah"/>
+<path d="M660 244 L500 290" class="a"/><path d="M500 290 l4 -9 l6 8z" class="ah"/>
+<rect x="340" y="294" width="220" height="50" rx="8" class="hot"/><text x="450" y="325" text-anchor="middle" class="k">stock = 9</text>
+<text x="450" y="378" text-anchor="middle" class="t">Two tickets sold, stock dropped by one. B's write silently replaced A's.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="SELECT FOR UPDATE turns the race into a queue: one buyer holds the row lock while the others wait, and each gets the up-to-date stock when its turn comes">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 14px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:15px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 15px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.k{fill:#0F0F0F;font:bold 15px Arial,Helvetica,sans-serif}
+.kt{fill:#0F0F0F;font:13px Arial,Helvetica,sans-serif}
+.box{fill:#1A1A1A;stroke:#888888;stroke-width:2;stroke-dasharray:6 4}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.row{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.a{stroke:#888888;stroke-width:2;fill:none}
+.ah{fill:#888888}
+</style>
+<rect width="900" height="380" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Fix 2: lock the row while you read it</text>
+<rect x="660" y="90" width="200" height="110" rx="10" class="row"/>
+<text x="760" y="124" text-anchor="middle" class="b">tickets, id = 1</text>
+<text x="760" y="150" text-anchor="middle" class="t">stock = 3</text>
+<text x="760" y="180" text-anchor="middle" class="y">locked by A</text>
+<rect x="470" y="110" width="150" height="70" rx="10" class="hot"/>
+<text x="545" y="140" text-anchor="middle" class="k">A</text>
+<text x="545" y="162" text-anchor="middle" class="kt">reads, checks, writes</text>
+<path d="M620 145 H654" class="a"/><path d="M654 145 l-9 -5 v10z" class="ah"/>
+<rect x="330" y="110" width="110" height="70" rx="10" class="box"/><text x="385" y="150" text-anchor="middle" class="b">B waits</text>
+<rect x="190" y="110" width="110" height="70" rx="10" class="box"/><text x="245" y="150" text-anchor="middle" class="b">C waits</text>
+<rect x="50" y="110" width="110" height="70" rx="10" class="box"/><text x="105" y="150" text-anchor="middle" class="b">D waits</text>
+<text x="40" y="250" class="t">The first SELECT ... FOR UPDATE takes the row lock. Every other buyer's SELECT ... FOR UPDATE</text>
+<text x="40" y="274" class="t">blocks until A commits or rolls back, then reads the stock A left behind. The check and the</text>
+<text x="40" y="298" class="t">write now happen with nobody else in between.</text>
+<text x="40" y="344" class="g">It only works if every code path that changes stock takes the same lock. One forgotten path reopens the race.</text>
+</svg>

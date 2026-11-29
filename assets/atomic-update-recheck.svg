@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="The atomic conditional update: A updates the row and holds it; B's UPDATE waits; when A commits, PostgreSQL re-checks B's WHERE clause against the new row, finds stock is 0, and updates nothing">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 14px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:15px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 16px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.m{fill:#FFFFFF;font:13px "Courier New",monospace}
+.k{fill:#0F0F0F;font:bold 13px "Courier New",monospace}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.wait{fill:#141414;stroke:#888888;stroke-width:2;stroke-dasharray:6 4}
+.lane{stroke:#333333;stroke-width:2}
+.pin{stroke:#FFC83B;stroke-width:1.5;stroke-dasharray:4 4}
+</style>
+<rect width="900" height="420" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Fix 1: put the check inside the write</text>
+<text x="40" y="96" class="b">Buyer A</text>
+<text x="40" y="196" class="b">Buyer B</text>
+<line x1="140" y1="90" x2="870" y2="90" class="lane"/>
+<line x1="140" y1="190" x2="870" y2="190" class="lane"/>
+<rect x="150" y="70" width="300" height="40" rx="6" class="hot"/>
+<text x="300" y="95" text-anchor="middle" class="k">UPDATE ... WHERE stock &gt; 0  (1 row)</text>
+<rect x="470" y="70" width="170" height="40" rx="6" class="box"/>
+<text x="555" y="95" text-anchor="middle" class="m">INSERT, COMMIT</text>
+<rect x="190" y="170" width="450" height="40" rx="6" class="wait"/>
+<text x="415" y="195" text-anchor="middle" class="m">UPDATE ... WHERE stock &gt; 0   waits for A's row lock</text>
+<rect x="650" y="170" width="210" height="40" rx="6" class="box"/>
+<text x="755" y="195" text-anchor="middle" class="m">re-check: 0 rows</text>
+<line x1="645" y1="60" x2="645" y2="230" class="pin"/>
+<text x="645" y="250" text-anchor="middle" class="y">A commits</text>
+<text x="40" y="300" class="t">In PostgreSQL's default READ COMMITTED mode, a waiting UPDATE does not use the value it saw</text>
+<text x="40" y="324" class="t">before it waited. When the lock is released, the database re-evaluates the WHERE clause</text>
+<text x="40" y="348" class="t">against the newly committed row. stock &gt; 0 is now false, so B updates nothing.</text>
+<text x="40" y="390" class="g">Measured in the lab with 500 ms between A's update and A's commit: B waited, then updated 0 rows</text>
+</svg>

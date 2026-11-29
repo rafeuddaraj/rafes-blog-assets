@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="One Node.js thread running two requests: every await hands control to the other request, so their steps interleave even without parallel threads">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 14px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:15px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 16px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.m{fill:#FFFFFF;font:13px "Courier New",monospace}
+.k{fill:#0F0F0F;font:bold 13px "Courier New",monospace}
+.a{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.bb{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.door{stroke:#888888;stroke-width:2;stroke-dasharray:4 4}
+.lane{stroke:#333333;stroke-width:2}
+</style>
+<rect width="900" height="400" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">One thread, two requests: every await is a door</text>
+<text x="40" y="96" class="b">One Node.js</text>
+<text x="40" y="116" class="b">thread</text>
+<line x1="160" y1="104" x2="870" y2="104" class="lane"/>
+<rect x="170" y="84" width="150" height="40" rx="6" class="a"/><text x="245" y="109" text-anchor="middle" class="m">A: SELECT stock</text>
+<rect x="330" y="84" width="150" height="40" rx="6" class="bb"/><text x="405" y="109" text-anchor="middle" class="k">B: SELECT stock</text>
+<rect x="490" y="84" width="180" height="40" rx="6" class="a"/><text x="580" y="109" text-anchor="middle" class="m">A: UPDATE stock=0</text>
+<rect x="680" y="84" width="180" height="40" rx="6" class="bb"/><text x="770" y="109" text-anchor="middle" class="k">B: UPDATE stock=0</text>
+<line x1="325" y1="70" x2="325" y2="150" class="door"/>
+<line x1="485" y1="70" x2="485" y2="150" class="door"/>
+<line x1="675" y1="70" x2="675" y2="150" class="door"/>
+<text x="325" y="168" text-anchor="middle" class="y">await</text>
+<text x="485" y="168" text-anchor="middle" class="y">await</text>
+<text x="675" y="168" text-anchor="middle" class="y">await</text>
+<text x="40" y="230" class="t">While A waits for the database, the event loop runs B. Nothing runs in parallel,</text>
+<text x="40" y="254" class="t">yet A and B still interleave, because each await is a point where another</text>
+<text x="40" y="278" class="t">request can step in. Concurrency is enough for a race; parallelism is not required.</text>
+<text x="40" y="330" class="g">Python asyncio, Go goroutines, PHP-FPM workers and Java thread pools all reach the same result</text>
+<text x="40" y="350" class="g">by different routes: as long as two requests can be in flight at once, their steps can interleave.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-label="Two buyers race for the last ticket: both read stock 1, both pass the check, both write stock 0, and two orders are created for one ticket">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 15px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:15px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 17px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.m{fill:#FFFFFF;font:14px "Courier New",monospace}
+.k{fill:#0F0F0F;font:bold 14px "Courier New",monospace}
+.lane{stroke:#333333;stroke-width:2}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.db{fill:#141414;stroke:#888888;stroke-width:2}
+.gap{fill:#FFC83B;opacity:0.12}
+</style>
+<rect width="900" height="470" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">The last ticket, two buyers, one gap</text>
+<text x="40" y="74" class="b">Buyer A</text>
+<text x="40" y="164" class="b">Database</text>
+<text x="40" y="254" class="b">Buyer B</text>
+<line x1="150" y1="68" x2="870" y2="68" class="lane"/>
+<line x1="150" y1="158" x2="870" y2="158" class="lane"/>
+<line x1="150" y1="248" x2="870" y2="248" class="lane"/>
+<rect x="290" y="48" width="360" height="230" class="gap"/>
+<text x="470" y="300" text-anchor="middle" class="y">the gap between reading and writing</text>
+<rect x="160" y="50" width="120" height="36" rx="6" class="box"/><text x="220" y="73" text-anchor="middle" class="m">SELECT</text>
+<rect x="200" y="230" width="120" height="36" rx="6" class="box"/><text x="260" y="253" text-anchor="middle" class="m">SELECT</text>
+<rect x="160" y="140" width="110" height="36" rx="6" class="db"/><text x="215" y="163" text-anchor="middle" class="m">stock = 1</text>
+<text x="390" y="78" text-anchor="middle" class="g">1 &gt;= 1, OK</text>
+<text x="430" y="258" text-anchor="middle" class="g">1 &gt;= 1, OK</text>
+<rect x="520" y="50" width="160" height="36" rx="6" class="hot"/><text x="600" y="73" text-anchor="middle" class="k">UPDATE stock=0</text>
+<rect x="680" y="230" width="160" height="36" rx="6" class="hot"/><text x="760" y="253" text-anchor="middle" class="k">UPDATE stock=0</text>
+<rect x="560" y="140" width="110" height="36" rx="6" class="db"/><text x="615" y="163" text-anchor="middle" class="m">stock = 0</text>
+<rect x="720" y="140" width="110" height="36" rx="6" class="db"/><text x="775" y="163" text-anchor="middle" class="m">stock = 0</text>
+<text x="40" y="350" class="b">What each buyer was told</text>
+<text x="40" y="380" class="t">A: "You got the ticket."   B: "You got the ticket."</text>
+<text x="40" y="414" class="b">What the database says afterwards</text>
+<text x="40" y="444" class="t">2 orders, stock 0. Nothing looks wrong, and one ticket was sold twice.</text>
+</svg>

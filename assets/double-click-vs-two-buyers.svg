@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Two different problems: the same buyer sending the same request twice is solved with an idempotency key and a unique constraint; two different buyers competing for the last ticket is solved with an atomic update or a lock">
+<style>
+.h{fill:#FFC83B;font:bold 18px Arial,Helvetica,sans-serif}
+.y{fill:#FFC83B;font:bold 16px Arial,Helvetica,sans-serif}
+.t{fill:#FFFFFF;font:15px Arial,Helvetica,sans-serif}
+.b{fill:#FFFFFF;font:bold 16px Arial,Helvetica,sans-serif}
+.g{fill:#888888;font:13px Arial,Helvetica,sans-serif}
+.k{fill:#0F0F0F;font:bold 15px Arial,Helvetica,sans-serif}
+.kt{fill:#0F0F0F;font:14px Arial,Helvetica,sans-serif}
+.box{fill:#1A1A1A;stroke:#FFFFFF;stroke-width:2}
+.hot{fill:#FFC83B;stroke:#FFC83B;stroke-width:2}
+.div{stroke:#333333;stroke-width:2}
+</style>
+<rect width="900" height="400" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" class="h">Two problems that look the same</text>
+<line x1="450" y1="60" x2="450" y2="330" class="div"/>
+<text x="225" y="78" text-anchor="middle" class="y">Same buyer, same request, twice</text>
+<rect x="40" y="96" width="370" height="96" rx="10" class="box"/>
+<text x="225" y="126" text-anchor="middle" class="t">A double click, a retry after a timeout,</text>
+<text x="225" y="148" text-anchor="middle" class="t">a mobile app resending on a bad network</text>
+<text x="225" y="176" text-anchor="middle" class="g">one intent, many attempts</text>
+<rect x="40" y="212" width="370" height="110" rx="10" class="hot"/>
+<text x="225" y="242" text-anchor="middle" class="k">Fix: idempotency</text>
+<text x="225" y="268" text-anchor="middle" class="kt">send one key per checkout attempt and store it</text>
+<text x="225" y="290" text-anchor="middle" class="kt">behind a UNIQUE constraint, so the second</text>
+<text x="225" y="312" text-anchor="middle" class="kt">attempt finds the first instead of a new order</text>
+<text x="675" y="78" text-anchor="middle" class="y">Different buyers, one ticket</text>
+<rect x="490" y="96" width="370" height="96" rx="10" class="box"/>
+<text x="675" y="126" text-anchor="middle" class="t">Two people, two phones, two valid</text>
+<text x="675" y="148" text-anchor="middle" class="t">requests, and only one seat left</text>
+<text x="675" y="176" text-anchor="middle" class="g">two intents, one resource</text>
+<rect x="490" y="212" width="370" height="110" rx="10" class="hot"/>
+<text x="675" y="242" text-anchor="middle" class="k">Fix: concurrency control</text>
+<text x="675" y="268" text-anchor="middle" class="kt">an atomic conditional update, a row lock,</text>
+<text x="675" y="290" text-anchor="middle" class="kt">an optimistic version check, or SERIALIZABLE</text>
+<text x="675" y="312" text-anchor="middle" class="kt">with retry</text>
+<text x="450" y="364" text-anchor="middle" class="g">A real checkout usually needs both</text>
+</svg>
